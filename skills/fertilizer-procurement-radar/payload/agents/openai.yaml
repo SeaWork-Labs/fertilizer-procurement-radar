@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "化肥采购招投标商机雷达"
+display_name_en: "Fertilizer Procurement Radar"
+short_description: "查询尿素、氮磷钾及复合肥采购商机"
+description: "查询化肥采购招采线索，按品种、养分配方、技术指标、规格数量、包装批次、资质证明、交付验收和金额口径核验，并排除种子农药、有机肥和生物肥孤立采购、土壤调理剂、施肥服务及肥料生产设备；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $fertilizer-procurement-radar 查询化肥采购商机，并保留品种、养分指标、规格数量、资质、交付验收和金额口径的核验状态。"
+examples_zh:
+  - "查全国近30天化肥采购项目，先看第1页。"
+  - "查黑龙江尿素、复合肥、磷酸二铵和钾肥采购商机。"
+  - "分析近6个月化肥采购中标线索，说明品种、养分指标、规格数量、交付和金额口径。"
+examples_en:
+  - "Find nationwide fertilizer procurement opportunities from the past 30 days, starting with page one."
+  - "Find urea, compound fertilizer, diammonium phosphate and potash procurements in Heilongjiang."
+  - "Analyze six months of fertilizer awards by product, nutrient criteria, specification, quantity, delivery and amount basis."
+interface:
+  display_name: "化肥采购招投标商机雷达"
+  short_description: "查询尿素、氮磷钾及复合肥采购商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $fertilizer-procurement-radar 查询化肥采购商机。"
